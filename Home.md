@@ -9,3 +9,6 @@
 
 **II. Portfolio Analysis**
 * [Optimization of a portfolio consisting of five exchange traded funds](https://github.com/yashusharma1812/python-projects/blob/main/Portfolio%20Optimization%20-%20ETF.ipynb)
+
+**III. Derivatives**
+* [Binomial Model for Option Valuation](https://github.com/yashusharma1812/python-projects/blob/main/Binomial%20Model.ipynb)
